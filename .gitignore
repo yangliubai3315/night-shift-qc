@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.bak
+.env
+state.json
+state.json.tmp
+run.log
+node_modules/
